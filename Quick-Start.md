@@ -6,7 +6,7 @@ including EntityFramework, Dapper or ADO.NET; And for all database servers (SQL 
 
 **DbMocker** is an Open Source project. Go to https://github.com/Apps72/DbMocker to fork or improve the source code.
 
-## Quick start
+# Quick start
 
 1. Add the **NuGet package** [DbMocker ](https://www.nuget.org/packages/DbMocker).
 
