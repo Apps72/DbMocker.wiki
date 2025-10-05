@@ -1,5 +1,3 @@
-# Conditions
-
 ## When
 
 Use the `When` method to describe the condition to be detected.
