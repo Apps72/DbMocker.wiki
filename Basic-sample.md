@@ -3,7 +3,7 @@
 Create a console applicaion and instanciate a `SqlConnection` 
 to your SQL Server database.
 
-All these examples use an **EMP** [employees table](../dbcmd/db-scott.md):
+All these examples use an **EMP** [employees table](https://github.com/Apps72/Dev.Data/blob/master/Test/Core/Data/Scott.sql):
 
 |EMPNO |ENAME  |JOB      |MGR  |
 |---   |---    |---      |---  |
