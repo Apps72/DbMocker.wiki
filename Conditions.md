@@ -30,7 +30,7 @@ conn.Mocks
 > Each request in your application must have the equivalent _Tag_ 
 > (via a SQL comment or by using the `TagWith` method)
 
-See the [TagWith](../dbcmd/tag.md) method included in Database Command toolkit.
+See the [TagWith](https://apps72.com/dbcmd/tag.html) method included in **Database** Command toolkit.
 
 ## `WhenAny` method
 
