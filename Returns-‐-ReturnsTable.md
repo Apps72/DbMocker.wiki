@@ -1,6 +1,6 @@
 # ReturnsTable
 
-When a condition [condition](conditions.md) is verified, 
+When a condition [condition](Conditions) is verified, 
 a mocked table will be return. There are many ways to define a **MockTable**.
 
 ## New instance
