@@ -17,9 +17,6 @@
    it will be intercepted by **DbMocker** which will return a table 
    containing the value 14.
 
-
-👉 Find extra samples on the next [Sample page](Basic-sample)
-
     ```CSharp
     conn.Mocks
         .When(cmd => cmd.CommandText.Contains("SELECT COUNT"))
@@ -30,3 +27,7 @@
 4. Don't change your app source code. 
    Call your methods using this `MockDbConnection` reference, 
    and validate your results.
+
+---
+
+👉 Find extra samples on the next [Sample page](Basic-sample)
