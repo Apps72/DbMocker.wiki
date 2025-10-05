@@ -6,5 +6,5 @@
   - [ReturnsTable from string](Returns-‐-ReturnsTable-from-string)
   - [ReturnsRow](Returns-‐-ReturnsRows)
   - [ReturnsScalar](Returns-‐-ReturnsScalar)
-  - [MockTable.FromType](Returns---MockTable.FromType)
+  - [MockTable.FromType](Returns-‐-MockTable.FromType)
 - [Check SQL syntax](Check-SQL-Syntax)
