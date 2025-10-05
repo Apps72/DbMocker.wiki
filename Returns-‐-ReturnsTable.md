@@ -83,4 +83,4 @@ conn.Mocks
 ## FromCsv
 
 You can create a MockTable, using a CSV string with all data.
-Go to the [next page for more information](returns-table-csv.md).
+Go to the [next page for more information](Returns-‐-ReturnsTable-from-string#returnstable-from-a-csv).
