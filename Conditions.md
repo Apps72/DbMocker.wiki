@@ -1,4 +1,4 @@
-## When
+## `When` method
 
 Use the `When` method to describe the condition to be detected.
 This condition is based on a Lambda expression containing 
@@ -14,7 +14,7 @@ conn.Mocks
 Based on this condition, when a SQL query will be detected, 
 the `Returns` values will be sent.
 
-## WhenTag
+## `WhenTag` method
 
 Use the `WhenTag` method to detect query containing a row starting 
 with a comment `-- MyTag`. This is compatible with [EFCore 2.2](https://docs.microsoft.com/ef/core/querying/tags), 
@@ -32,7 +32,7 @@ conn.Mocks
 
 See the [TagWith](../dbcmd/tag.md) method included in Database Command toolkit.
 
-## WhenAny
+## `WhenAny` method
 
 Use the `WhenAny` method to detect all SQL queries. 
 In this case, all queries to the database will return the data specified 
@@ -44,7 +44,7 @@ conn.Mocks
     .ReturnsTable(...);
 ```
 
-## LoadTagsFromResources
+## `LoadTagsFromResources` method
 
 To avoid creating dozens of `.WhenTag().ReturnsTable()`, you can use the method `LoadTagsFromResources`.
 This method search all text files embedded in your projects and use the name as the Tag Name.
