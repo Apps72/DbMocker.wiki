@@ -49,7 +49,7 @@ conn.Mocks
 To avoid creating dozens of `.WhenTag().ReturnsTable()`, you can use the method `LoadTagsFromResources`.
 This method search all text files embedded in your projects and use the name as the Tag Name.
 
-See [LoadTagsFromResources](Returns---ReturnsTable-from-string.md)
+See [LoadTagsFromResources](Returns---ReturnsTable-from-string)
 
 ## Checking order
 
