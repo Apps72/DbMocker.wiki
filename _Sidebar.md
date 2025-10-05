@@ -1,4 +1,4 @@
-- [Quickstart](Quickstart)
+- [Quickstart](Quick-Start)
 - [Basic sample](Basic-sample)
 - [Conditions](https://apps72.com/dbmocker/conditions.html)
 - [Returns](https://apps72.com/dbmocker/returns.html)
